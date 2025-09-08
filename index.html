@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing Panel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="eyebrow">Simple, transparent pricing</span>
+      <h1>Choose the plan that grows with you</h1>
+      <p class="lead">Toggle between monthly and yearly billing. Yearly plans include two months free.</p>
+
+      <div class="billing-toggle">
+        <span>Monthly</span>
+        <label class="switch">
+          <input type="checkbox" id="billing">
+          <span class="knob"></span>
+        </label>
+        <span>Yearly</span>
+        <span class="save-pill" id="save-pill">Save 16%</span>
+      </div>
+    </header>
+
+    <main class="grid" id="plans">
+      <article class="card" data-month="0" data-year="0">
+        <div class="title">Starter</div>
+        <div class="subtitle">Get going with the basics</div>
+        <div class="price-row">
+          <div class="price">₹<span class="amount">0</span></div>
+          <div class="per">/ <span class="period">month</span></div>
+        </div>
+        <ul class="features">
+          <li>✅ 1 project</li>
+          <li>✅ Community support</li>
+          <li>✅ Basic analytics</li>
+        </ul>
+        <a href="#" class="cta">Get started</a>
+      </article>
+
+      <article class="card popular" data-month="799" data-year="7990">
+        <span class="badge">Most popular</span>
+        <div class="title">Pro</div>
+        <div class="subtitle">Everything you need to scale</div>
+        <div class="price-row">
+          <div class="price">₹<span class="amount">799</span></div>
+          <div class="per">/ <span class="period">month</span></div>
+        </div>
+        <ul class="features">
+          <li>✅ Unlimited projects</li>
+          <li>✅ Priority email support</li>
+          <li>✅ Advanced analytics</li>
+          <li>✅ Custom domains</li>
+        </ul>
+        <a href="#" class="cta primary">Start Pro</a>
+      </article>
+
+      <article class="card" data-month="1999" data-year="19990">
+        <div class="title">Business</div>
+        <div class="subtitle">Collaboration & security</div>
+        <div class="price-row">
+          <div class="price">₹<span class="amount">1999</span></div>
+          <div class="per">/ <span class="period">month</span></div>
+        </div>
+        <ul class="features">
+          <li>✅ Everything in Pro</li>
+          <li>✅ 5 team seats included</li>
+          <li>✅ SSO & role-based access</li>
+          <li>✅ 99.9% uptime SLA</li>
+        </ul>
+        <a href="#" class="cta">Contact sales</a>
+      </article>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
